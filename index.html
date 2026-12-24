@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 1: Landing Page</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="landing.css">
+    <style>
+        /* ============================================
+           TASK INSTRUCTIONS - DO NOT MODIFY THIS BLOCK
+           ============================================ */
+        .uni-header { display: flex; align-items: center; gap: 10px; padding: 15px 30px; border-bottom: 1px solid rgba(255,255,255,0.06); background: #0f0f1a; font-family: 'Inter', sans-serif; }
+        .uni-header img { width: 35px; height: 35px; border-radius: 8px; object-fit: contain; background: #fff; padding: 2px; }
+        .uni-header span { color: #888; font-size: 0.85rem; font-weight: 600; }
+        .instructions { font-family: 'Inter', sans-serif; background: #0f0f1a; color: #e0e0e0; padding: 30px; border-bottom: 2px dashed rgba(76,175,80,0.3); }
+        .instructions h1 { color: #4caf50; margin-bottom: 5px; font-size: 1.8rem; }
+        .instructions .desc { color: #888; margin-bottom: 25px; }
+        .task { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); border-radius: 10px; padding: 20px; margin-bottom: 15px; }
+        .task h3 { color: #fff; margin-bottom: 8px; }
+        .task-num { color: #4caf50; font-weight: 700; }
+        .hint { background: rgba(76,175,80,0.08); border: 1px solid rgba(76,175,80,0.2); border-radius: 8px; padding: 12px; margin-top: 8px; font-size: 0.9rem; }
+        .hint strong { color: #4caf50; }
+        .instructions code { background: rgba(255,255,255,0.08); padding: 2px 8px; border-radius: 4px; color: #4caf50; font-family: monospace; direction: ltr; display: inline-block; }
+    </style>
+</head>
+<body>
+
+    <div class="uni-header">
+        <span>Al-Aqsa University - Web Development 1</span>
+    </div>
+
+    <div class="instructions">
+        <h1>Task 1: Build a Landing Page</h1>
+        <p class="desc">Create a complete landing page layout using Flexbox and CSS Grid. Style it in the external file <code>landing.css</code>.</p>
+
+        <div class="task">
+            <h3><span class="task-num">TODO 1:</span> Fixed Navbar with Flexbox</h3>
+            <p>Style <code>.navbar</code> using flexbox with logo on the left and navigation links on the right.</p>
+            <div class="hint">
+                <strong>Hint:</strong> <code>display: flex; justify-content: space-between; align-items: center; position: fixed; top: 0; width: 100%;</code>
+            </div>
+        </div>
+
+        <div class="task">
+            <h3><span class="task-num">TODO 2:</span> Hero Section</h3>
+            <p>Center the hero content both horizontally and vertically using flexbox. Make it full viewport height.</p>
+            <div class="hint">
+                <strong>Hint:</strong> <code>display: flex; justify-content: center; align-items: center; min-height: 100vh;</code>
+            </div>
+        </div>
+
+        <div class="task">
+            <h3><span class="task-num">TODO 3:</span> Features Section (3-Column Grid)</h3>
+            <p>Use CSS Grid to create a 3-column layout for the feature cards.</p>
+            <div class="hint">
+                <strong>Hint:</strong> <code>display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px;</code>
+            </div>
+        </div>
+     <div class="task">
+            <h3><span class="task-num">TODO 4:</span> Testimonials (Flexbox Row)</h3>
+            <p>Display testimonial cards in a flexbox row with equal spacing.</p>
+            <div class="hint">
+                <strong>Hint:</strong> <code>display: flex; gap: 20px; flex-wrap: wrap; justify-content: center;</code>
+            </div>
+        </div>
+
+        <div class="task">
+            <h3><span class="task-num">TODO 5:</span> Footer (3-Column Grid)</h3>
+            <p>Create a 3-column footer using CSS Grid with links, about text, and social links.</p>
+            <div class="hint">
+                <strong>Hint:</strong> <code>display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px;</code>
+            </div>
+        </div>
+    </div>
+
+    <!-- =============================================
+         LANDING PAGE HTML - Style in landing.css
+         ============================================= -->
+
+    <!-- TODO 1: Navbar -->
+    <nav class="navbar">
+        <div class="logo">TechLaunch</div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- TODO 2: Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Build Something Amazing</h1>
+            <p class="hero-subtitle">The modern platform for web developers. Ship faster, scale better, and delight your users.</p>
+            <div class="hero-buttons">
+                <a href="#features" class="btn btn-primary">Get Started</a>
+                <a href="#testimonials" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- TODO 3: Features Section -->
+    <section class="features" id="features">
+        <h2 class="section-heading">Why Choose Us</h2>
+        <p class="section-subheading">Everything you need to build modern websites</p>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m13 2-9 12h7l-1 8 10-12h-7l1-8Z"/></svg></div>
+                <h3>Lightning Fast</h3>
+                <p>Optimized performance that loads in milliseconds. Your users will love the speed.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4m-4 4v2"/></svg></div>
+                <h3>Secure by Default</h3>
+                <p>Enterprise-grade security built into every layer. Sleep well at night.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16 8 12s4-8 12-8c0 8-8 12-8 12Zm-3-5H5l-2 4 5-1m5 2v3l-4 2 1-5M5 19l-2 2M15 9h.01"/></svg></div>
+                <h3>Easy to Deploy</h3>
+                <p>One-click deployment to any cloud provider. No DevOps experience needed.</p>
+            </div>
+       </div>
+    </section>
+
+    <!-- TODO 4: Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <h2 class="section-heading">What People Say</h2>
+        <div class="testimonials-container">
+            <div class="testimonial-card">
+                <p class="testimonial-text">"This platform changed how we build products. Our development time was cut in half."</p>
+                <div class="testimonial-author">
+                    <img src="https://i.pravatar.cc/50?img=1" alt="Avatar" class="author-avatar">
+                    <div>
+                        <strong>Sarah Johnson</strong>
+                        <span>CTO, TechCorp</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-text">"The best developer experience I've ever had. Clean, intuitive, and powerful."</p>
+                <div class="testimonial-author">
+                    <img src="https://i.pravatar.cc/50?img=3" alt="Avatar" class="author-avatar">
+                    <div>
+                        <strong>Ahmed Hassan</strong>
+                        <span>Lead Developer, StartupXYZ</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-text">"We migrated our entire infrastructure in a weekend. Incredible documentation!"</p>
+                <div class="testimonial-author">
+                    <img src="https://i.pravatar.cc/50?img=5" alt="Avatar" class="author-avatar">
+                    <div>
+                        <strong>Maria Garcia</strong>
+                        <span>Founder, WebFlow</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TODO 5: Footer -->
+    <footer class="site-footer" id="contact">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#">Pricing</a></li>
+                    <li><a href="#">Documentation</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>About Us</h4>
+                <p>TechLaunch is a modern web development platform built for developers who value speed, security, and simplicity. Founded in 2024.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Connect</h4>
+                <ul>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">GitHub</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">Discord</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 TechLaunch. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>   
+        
